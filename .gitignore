@@ -1,0 +1,34 @@
+# --- package installs (reproduce via package-selected-packages) ---
+elpa/
+eln-cache/
+.cache/
+transient/
+
+# --- compiled tree-sitter grammars (platform-specific; rebuild via
+#     M-x my/treesit-install-all) ---
+tree-sitter/
+
+# --- vendored upstream clone (has its own .git; 24MB) ---
+pkg/emacs-color-theme-solarized/
+
+# --- runtime state / churn ---
+backups/
+auto-save/
+auto-save-list/
+.lsp-session-v1
+.old-lsp-session-v1
+.old2-lsp-session-v1
+projectile-bookmarks.eld
+recentf
+places
+history
+tramp
+network-security.data
+url/
+request/
+
+# --- editor leftovers ---
+*~
+\#*\#
+*.elc
+init.el.bck
